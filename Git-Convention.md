@@ -76,7 +76,7 @@
 
 ## 📦 Merge 정책
 
-- 머지 방식: **Squash and Merge** (커밋 히스토리 깔끔하게 유지)
+- 머지 방식: ~~**Squash and Merge** (커밋 히스토리 깔끔하게 유지)~~ => Merge
 - PR 리뷰 승인 후 직접 머지 (또는 Maintainer 권한자 머지)
 - 머지 후 main 브랜치에 배포 자동화 연동 가능
 
