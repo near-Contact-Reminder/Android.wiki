@@ -21,7 +21,7 @@
 
 | 타입       | 접두어 예시             | 설명 |
 |------------|--------------------------|------|
-| 기능       | `feature/`login-form     | 새로운 기능 개발 |
+| 기능       | `feat/`login-form     | 새로운 기능 개발 |
 | 버그 수정  | `fix/`login-error        | 버그 수정 작업 |
 | 리팩토링   | `refactor/`auth-handler  | 코드 리팩토링 |
 | 문서       | `docs/`readme-update     | 문서 수정 |
@@ -30,7 +30,7 @@
 
 > 브랜치명은 `타입/간단한-설명` 형식을 따릅니다. 하이픈(-)을 사용해 읽기 쉽게 작성합니다.
 > 브랜치명에는 관련 이슈 번호를 포함할 수 있습니다 (선택 사항).  
-> 예: `feature/#15_login-form` → 이슈 #15 관련 작업
+> 예: `feat/#15_login-form` → 이슈 #15 관련 작업
 
 
 ---
@@ -41,7 +41,7 @@
 - **PR 제목 컨벤션**
   ```
   [타입] #[이슈번호] 간단한 설명
-  예: [Feature] #15 로그인 폼 UI 구현
+  예: [Feat] #15 로그인 폼 UI 구현
   ```
 
 - **관련 이슈**
@@ -53,7 +53,7 @@
 
   ```
   [타입] 간단한 설명
-  예: [Feature] 로그인 폼 UI 구현
+  예: [Feat] 로그인 폼 UI 구현
   ```
 
 - **PR 설명 템플릿 예시**
@@ -76,7 +76,7 @@
 
 ## 📦 Merge 정책
 
-- 머지 방식: ~~**Squash and Merge** (커밋 히스토리 깔끔하게 유지)~~ => Merge
+- 머지 방식: ~~**Merge Pull Request** (커밋 히스토리 깔끔하게 유지)~~ => Merge
 - PR 리뷰 승인 후 직접 머지 (또는 Maintainer 권한자 머지)
 - 머지 후 main 브랜치에 배포 자동화 연동 가능
 
@@ -97,14 +97,14 @@ git checkout main
 git pull origin main
 
 # 2. 작업 브랜치 생성
-git checkout -b feature/login-form
+git checkout -b feat/login-form
 
 # 3. 작업 수행 및 커밋
 git add .
 git commit -m "feat: 로그인 폼 UI 구현"
 
 # 4. 원격 저장소에 푸시
-git push origin feature/login-form
+git push origin feat/login-form
 
 # 5. GitHub에서 PR 생성 후 리뷰 & 머지
 ```
